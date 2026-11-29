@@ -12,6 +12,6 @@
 | نام | نقش | فایل‌ها |
 | :--- | :--- | :--- |
 | پارسا سلیمی | Project Manager | — |
-| احمد بوالحسنی | API | [فایل ۱](api/main.py) ، [فایل ۲](api/requirements.py) |
+| احمد بوالحسنی | API | [فایل ۱](api/main.py) ، [فایل ۲](/requirements.py) |
 | علی رضایی | Backend | [فایل ۱](data.py)
 | علی ابراهیمی | Frontend | [فایل ۱](index.html)
