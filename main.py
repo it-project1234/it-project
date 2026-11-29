@@ -6,7 +6,7 @@ from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.middleware.gzip import GZipMiddleware
 
-from data import DISPLAY_COLS, HIDDEN_COLS, df, summary, to_python, to_records
+from backend.data import DISPLAY_COLS, HIDDEN_COLS, df, summary, to_python, to_records
 
 # ----------------------------------------------------------------------------
 # تنظیمات اپلیکیشن
