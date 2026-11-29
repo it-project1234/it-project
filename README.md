@@ -1,13 +1,17 @@
+
 # Cheapest Electric Cars
 
-Members: احمد بوالحسنی ، علی رضایی ، علی ابراهیمی ، پارسا سلیمی
+پروژه‌ای برای بررسی ارزان‌ترین خودروهای برقی با استفاده از دیتاست Kaggle و نمایش آن روی سایت.
 
-Dataset: Cheapest Electric Cars - https://www.kaggle.com/datasets/kkhandekar/cheapest-electric-cars
+## لینک‌ها
+* **سایت پروژه:** https://it-project1234.github.io/it-project/
+* **دیتاست Kaggle:** https://www.kaggle.com/datasets/kkhandekar/cheapest-electric-cars
 
-Live site: https://it-project1234.github.io/it-project/
+## اعضا و فایل‌ها
 
-Roles:
-- پارسا سلیمی: Project Manager
-- احمد بوالحسنی: API
-- علی رضایی: Backend
-- علی ابراهیمی: Frontend
+| نام | نقش | فایل‌ها |
+| :--- | :--- | :--- |
+| پارسا سلیمی | Project Manager | — |
+| احمد بوالحسنی | API | [فایل ۱](...) ، [فایل ۲](...) |
+| علی رضایی | Backend | [فایل ۱](...) ، [فایل ۲](...) |
+| علی ابراهیمی | Frontend | [فایل ۱](...) ، [فایل ۲](...) |
